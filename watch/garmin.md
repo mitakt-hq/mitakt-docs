@@ -17,14 +17,14 @@ A Garmin watch can't stay paired with Garmin Connect while you use Mitakt. You r
 
 ## Pair it on Android
 
-1. Put your watch in pairing mode, from the phone settings in its menu.
+1. Hold the **Back** button on your watch, then choose the settings icon, **Phone** and **Pair Phone**. On other models the menu can be slightly different.
 2. Pair it in **your phone's Bluetooth settings**.
 3. In Mitakt, choose Garmin on the pairing screen, and tap **Search for device**.
 4. If you have more than one Garmin, choose the right one.
 
 ## Pair it on iPhone
 
-1. Put your watch in pairing mode, from the phone settings in its menu.
+1. Hold the **Back** button on your watch, then choose the settings icon, **Phone** and **Pair Phone**. On other models the menu can be slightly different.
 2. In Mitakt, choose Garmin on the pairing screen, hold the watch close, and tap **Search for device**.
 3. Confirm the code when your iPhone asks.
 
