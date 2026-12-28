@@ -32,7 +32,7 @@ gh_edit_repository: https://github.com/mitakt-hq/mitakt-docs
 gh_edit_branch: develop
 gh_edit_view_mode: edit
 
-footer_content: '<a href="https://mitakt.com/privacy/">Privacy</a> · <a href="https://mitakt.com/terms/">Terms</a> · <a href="mailto:support@mitakt.com">Contact support</a>'
+footer_content: '<a href="https://mitakt.com/privacy/">Privacy</a> · <a href="https://mitakt.com/terms/">Terms</a> · <a href="mailto:support@mitakt.com">Contact support</a><br>Text: <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · <a href="https://www.boip.int/en/trademarks-register?app=%2Fitem%2Fbx1555408">Mitakt® is a registered trademark</a> of Branie IT B.V.'
 
 sass:
   quiet_deps: true
