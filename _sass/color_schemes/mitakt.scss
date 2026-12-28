@@ -1,0 +1,18 @@
+$color-scheme: dark;
+$body-background-color: #09090b;
+$sidebar-color: #0d0d10;
+$body-heading-color: #ededf0;
+$body-text-color: #b9b9c1;
+$link-color: #00bfa5;
+$nav-child-link-color: #a1a1aa;
+$btn-primary-color: #00a892;
+$base-button-color: #18181c;
+$search-background-color: #111114;
+$search-result-preview-color: #a1a1aa;
+$table-background-color: #111114;
+$code-background-color: #18181c;
+$feedback-color: #18181c;
+$border-color: #1f1f24;
+$body-font-family: "Inter", ui-sans-serif, system-ui, sans-serif;
+
+@import "./vendor/accessible-pygments/github-dark";

@@ -1,0 +1,8 @@
+<!-- The app's launcher mark, same path and stroke as
+     mitakt-android's ic_launcher_foreground. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108">
+  <rect width="108" height="108" fill="#0A1A2F" />
+  <path d="M30,104 L30,28 L58,80 L74,28 L100,104"
+        fill="none" stroke="#00BFA5" stroke-width="19"
+        stroke-linejoin="miter" stroke-miterlimit="10" />
+</svg>

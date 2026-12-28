@@ -1,0 +1,39 @@
+@font-face {
+  font-family: "Inter";
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("/assets/fonts/InterVariable.woff2") format("woff2");
+}
+
+h1,
+h2,
+h3 {
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+.main-content {
+  line-height: 1.65;
+
+  h2 {
+    margin-top: 2.25em;
+  }
+
+  strong {
+    color: #ededf0;
+  }
+
+  .anchor-heading svg {
+    color: #a1a1aa;
+  }
+}
+
+.site-title svg {
+  color: #ededf0;
+  height: 1.35rem;
+  width: auto;
+}
+
+.site-title svg .dot {
+  color: #00bfa5;
+}
