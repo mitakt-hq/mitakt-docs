@@ -1,0 +1,12 @@
+{% if jekyll.environment == "production" %}
+<script>
+  var _paq = (window._paq = window._paq || []);
+  _paq.push(["disableCookies"]);
+  _paq.push(["setDoNotTrack", true]);
+  _paq.push(["trackPageView"]);
+  _paq.push(["enableLinkTracking"]);
+  _paq.push(["setTrackerUrl", "https://lgtm.matomo.cloud/matomo.php"]);
+  _paq.push(["setSiteId", "5"]);
+</script>
+<script async src="https://cdn.matomo.cloud/lgtm.matomo.cloud/matomo.js"></script>
+{% endif %}
