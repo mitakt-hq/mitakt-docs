@@ -23,8 +23,19 @@ Without an account there is no copy anywhere else. If you lose the phone, you lo
 
 Make a backup now and then: open **Settings**, then **Backup**, and export. Save the file somewhere other than your phone. On Android you can also let the app do this by itself, to a folder you choose.
 
-**A backup doesn't hold your imported history yet.** It holds the original recordings from your watch. Keep the export file from Polar or Garmin as well, so you can import it again on a new phone. We are working on this.
+The backup holds everything: your workouts and days, the recordings from your watch, the exports you imported and your settings. You can restore it on Android and on iPhone.
 
 ## Add an account later
 
 Open **Settings**, then **Profile**, and choose **Connect a server**. What is on your phone stays, and is copied to your account. See [Make an account](/start/make-an-account/).
+
+A profile gets one account, and you can't change that later.
+
+## Move to a different account
+
+1. Make a backup: open **Settings**, then **Backup**, and export.
+2. Open **Settings**, then **Profile**, and tap **Switch or add profile**. Sign in with the other account there.
+3. In the new profile, open **Settings**, then **Backup**, and restore your backup.
+4. Pair your watch again in the new profile.
+
+The same steps work after you delete an account. Make the backup before you delete it, because some older recordings may only be on the server.

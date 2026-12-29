@@ -36,4 +36,4 @@ It doesn't matter whether you type the Secret Key in capitals, with spaces or wi
 - An account that has stored nothing and hasn't been used for 30 days is deleted.
 - An account that hasn't been used for a year is deleted, with its data.
 
-An app or browser that is signed in and syncing counts as use. You can also delete your account yourself, under **Settings** and then **Profile**. [What happens then](https://mitakt.com/account-deletion/).
+An app or browser that is signed in and syncing counts as use. You can also delete your account yourself, under **Settings** and then **Profile**. [What happens then](https://mitakt.com/account-deletion/). After that, the profile on your phone can never have another account. [Move to a different account](/start/without-an-account/#move-to-a-different-account) tells you how to go on.
