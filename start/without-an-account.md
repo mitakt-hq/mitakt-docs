@@ -29,7 +29,7 @@ The backup holds everything: your workouts and days, the recordings from your wa
 
 Open **Settings**, then **Profile**, and choose **Connect a server**. What is on your phone stays, and is copied to your account. See [Make an account](/start/make-an-account/).
 
-A profile gets one account, and you can't change that later.
+The account stays with that profile for good. If you ever delete it, your data stays on your phone, and the steps below move it to a new account.
 
 ## Move to a different account
 
@@ -38,4 +38,4 @@ A profile gets one account, and you can't change that later.
 3. In the new profile, open **Settings**, then **Backup**, and restore your backup.
 4. Pair your watch again in the new profile.
 
-The same steps work after you delete an account. Make the backup before you delete it, because some older recordings may only be on the server.
+If you are going to delete your account, make the backup first, because some older recordings may only be on the server.
